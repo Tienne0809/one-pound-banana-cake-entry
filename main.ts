@@ -1,6 +1,8 @@
 // One Pound, One Perfect Banana Cake — program/v1 entry.
 // Writes one complete classic banana cake recipe to <output>/entry.txt.
 // Gate: UTF-8 text, 1-1000 characters. This text is 997 characters.
+// The recipe is length-checked before writing, so an over-gate edit fails
+// fast instead of producing an invalid entry file.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const RECIPE = `Banana Cake
